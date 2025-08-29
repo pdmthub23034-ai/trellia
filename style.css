@@ -1,0 +1,25 @@
+body {
+      background: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .banner-ad {
+	  margin-top:50px;
+      display: inline-block;
+      width: 100%;          /* banner luôn chiếm hết ngang */
+      max-width:250px;    /* giới hạn tối đa (có thể chỉnh) */
+      height: 400px;        /* chỉnh chiều cao nhỏ lại (ví dụ: 150px, 200px) */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .banner-ad img {
+      width: 100%;
+      height: 100%;         /* ép ảnh theo chiều cao đã định */
+      object-fit: cover;    /* giữ tỷ lệ, cắt thừa cho vừa khung */
+      display: block;
+    }
